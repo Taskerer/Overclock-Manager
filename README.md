@@ -30,7 +30,7 @@
 
 Если вам нравится Overclock Manager и вы хотите поддержать его развитие:
 
-- 💳 [Поддержать через Tinkoff](https://www.tinkoff.ru/cf/8HHVDNi8VMS)
+- 💳 [Поддержать через Tinkoff](https://t.tb.ru/pm_short/8HHVDNi8VMS)
 
 Спасибо за использование Overclock Manager!
 

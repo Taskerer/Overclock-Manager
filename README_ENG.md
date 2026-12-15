@@ -29,7 +29,7 @@
 
 If you enjoy Overclock Manager and want to support its development:
 
-- 💳 [Support via Tinkoff](https://www.tinkoff.ru/cf/8HHVDNi8VMS)
+- 💳 [Support via Tinkoff](https://t.tb.ru/pm_short/8HHVDNi8VMS)
 
 Thank you for using Overclock Manager!
 
